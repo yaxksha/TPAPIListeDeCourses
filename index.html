@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liste de courses</title>
+  </head>
+  <body>
+    <div>
+      <table>
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Quantité</th>
+            <th>Acheté</th>
+            <th>Editer</th>
+            <th>Supprimer</th>
+          </tr>
+        </thead>
+        <tbody id="tdBodyCourse"></tbody>
+      </table>
+      <div>
+        <button onclick="displayFormAjout()">Ajouter</button>
+        <button onclick="displayCourses(courses)">Afficher la Liste</button>
+        <form id="AjoutEditForm"></form>
+      </div>
+    </div>
+  </body>
+  <script src="scripts.js"></script>
+</html>
